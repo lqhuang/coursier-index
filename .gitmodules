@@ -1,0 +1,3 @@
+[submodule "jvm-index"]
+	path = jvm-index
+	url = https://github.com/coursier/jvm-index.git
